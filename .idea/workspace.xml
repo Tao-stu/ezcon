@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="c1bd6d0f-ba11-4ae6-b27c-9db8448da06a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/font/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/font/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/font/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/font/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/font/src/App.vue" beforeDir="false" afterPath="$PROJECT_DIR$/font/src/App.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/font/src/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/font/src/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/font/src/router/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/font/src/router/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/font/src/views/HomeView.vue" beforeDir="false" afterPath="$PROJECT_DIR$/font/src/views/HomeView.vue" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/font" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3EeXIo0cGigmRxLbPxLjHmrFvW7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c1bd6d0f-ba11-4ae6-b27c-9db8448da06a" name="Changes" comment="" />
+      <created>1780539933918</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780539933918</updated>
+      <workItem from="1780539943027" duration="57000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
